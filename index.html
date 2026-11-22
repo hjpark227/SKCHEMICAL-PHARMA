@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>박현지 구매 포트폴리오</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 차분하고 정확한 실무 문서, 숫자가 먼저 말한다
+   IDEA: 의약품 라벨과 구매 발주서, 칸으로 나뉜 약 상자처럼 정리된 한 장
+   PICTURE: 흩어진 구매 요청이 하나의 창구로 모여 발주·입고로 흐르는 통합구매 흐름도
+   COLOUR and TYPE: 흰 바탕, 에메랄드 #00a86b 블록, 연분홍 #ffd6e0 블록, 검정 / Schibsted Grotesk + Noto Sans KR
+   LAYOUT: 상자 면처럼 나뉜 사각 블록, 프로젝트는 문제-실행-결과 칸 */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0f0d,#e9f5ef);--mute:light-dark(#4b5752,#9fb8ac);
+--em:#00a86b;--emd:light-dark(#007a4e,#3fd29a);--pk:light-dark(#ffd6e0,#3a1f27);--pkink:light-dark(#5c1f30,#ffd6e0);
+--line:light-dark(#0b0f0d,#2f4a3d);--soft:light-dark(#f2f7f4,#0a2219);--card:light-dark(#ffffff,#072017)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+.band{padding:clamp(36px,5vw,80px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--ink);color:var(--bg);padding:8px 12px;z-index:9}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+h1,h2,h3{font-family:"Schibsted Grotesk","Noto Sans KR",sans-serif;font-weight:800;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.6vw,52px)}h2{font-size:clamp(26px,3.2vw,38px);margin-bottom:12px}h3{font-size:21px}
+p{margin:0 0 10px}.mute{color:var(--mute)}
+.num{font-family:"Schibsted Grotesk",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:12px max(5vw,16px)}
+nav b{font-family:"Schibsted Grotesk";margin-right:auto;font-size:17px}
+nav a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 0}nav a:hover,nav a:focus-visible{color:var(--emd);text-decoration:underline}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);border-bottom:2px solid var(--line)}
+.hero .txt{padding:clamp(32px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;gap:18px;justify-content:center}
+.tag{display:inline-block;background:var(--pk);color:var(--pkink);font-weight:700;font-size:14px;padding:4px 12px;border-radius:99px;align-self:flex-start}
+.hero .pic{background:var(--em);display:flex;align-items:center;justify-content:center;padding:28px;border-left:2px solid var(--line)}
+.hero svg{width:100%;max-width:560px;height:auto}
+.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;background:var(--line);border-bottom:2px solid var(--line)}
+.stat{padding:22px max(1.6vw,14px);background:var(--bg)}
+.stat .big{font-size:clamp(20px,2.1vw,30px);font-weight:800;color:var(--emd);line-height:1.1}
+.stat span{display:block;font-size:14px;color:var(--mute);margin-top:6px}
+/* way */
+.way{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:2px solid var(--line);margin-top:22px}
+.way div{padding:24px;border-right:2px solid var(--line)}.way div:last-child{border-right:0}
+.way i{font-style:normal;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--em);color:#fff;font-weight:800;margin-bottom:10px}
+/* projects */
+.ov{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 40px}
+.ov a{display:block;text-decoration:none;border:2px solid var(--line);padding:16px;background:var(--card)}
+.ov a:hover,.ov a:focus-visible{background:var(--pk);color:var(--pkink)}
+.ov small{display:block;color:var(--mute);font-size:13px}
+.proj{border:2px solid var(--line);margin-bottom:28px;background:var(--card)}
+.ph{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;padding:20px 24px;background:var(--soft);border-bottom:2px solid var(--line)}
+.ph .per{font-size:14px;color:var(--mute)}
+.pb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.pb section{padding:20px 24px;border-right:2px solid var(--line)}.pb section:last-child{border-right:0}
+.pb h4{margin:0 0 8px;font-size:14px;color:var(--emd)}
+.pb ul{margin:0;padding-left:18px}.pb li{margin-bottom:6px}
+.res{background:var(--pk);color:var(--pkink)}.res h4{color:var(--pkink)}
+.extra{border-top:2px solid var(--line);padding:20px 24px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{border-top:4px solid var(--em);padding-top:8px;font-size:14px;counter-increment:s}
+.steps li::before{content:"STEP " counter(s);display:block;font-weight:800;font-size:13px;color:var(--emd)}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:stretch}
+.ba div{border:2px dashed var(--line);padding:14px}.ba .after{border-style:solid;background:var(--soft)}
+.ba .arr{align-self:center;font-size:26px;font-weight:800;color:var(--emd)}
+.bar{margin:8px 0}.bar span{display:block;font-size:14px}.bar b{display:block;height:28px;background:var(--em);margin-top:4px}
+.bar.old b{background:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}th{font-size:14px}
+/* career */
+.tl{border-left:4px solid var(--em);margin-top:22px;padding-left:24px}
+.job{position:relative;margin-bottom:36px}.job::before{content:"";position:absolute;left:-34px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:4px solid var(--em)}
+.job .when{font-size:14px;color:var(--mute)}.job ul{padding-left:18px}
+details{border:2px solid var(--line);padding:0 16px;margin-top:12px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px}summary:focus-visible{outline:3px solid var(--em);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.chips span{border:2px solid var(--line);padding:4px 12px;font-size:14px;border-radius:99px}
+/* why */
+.why{background:var(--em);color:#04140d}
+.why .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:2px solid #04140d;margin-top:22px;background:#fff}
+.why .cards div{padding:22px;border-right:2px solid #04140d}.why .cards div:last-child{border-right:0}
+.ev{display:inline-block;background:#ffd6e0;color:#5c1f30;font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;margin-top:8px}
+.close{margin-top:26px;font-size:19px;font-weight:700}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mute);border-top:2px solid var(--line)}
+@media(max-width:1100px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero .pic{border-left:0;border-top:2px solid var(--line)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.pb,.way,.why .cards,.ov{grid-template-columns:1fr}.pb section,.way div,.why .cards div{border-right:0;border-bottom:2px solid var(--line)}.pb section:last-child,.way div:last-child,.why .cards div:last-child{border-bottom:0}.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.ba{grid-template-columns:1fr}.ba .arr{transform:rotate(90deg);justify-self:center}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}nav b{width:100%}table{font-size:13px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<nav aria-label="섹션 이동"><div class="wrap">
+<b>[SK케미칼] Pharma사업 구매 담당자 지원자 박현지</b>
+<a href="#way">업무 방식</a><a href="#projects">핵심 프로젝트</a><a href="#career">경력</a><a href="#why">Why me</a>
+</div></nav>
+
+<main id="main">
+<header class="hero">
+<div class="txt">
+<span class="tag">Pharma 구매 담당 · 구매 경력 3년+</span>
+<h1>구매의 성과는 단가와 공급 안정성으로 증명됩니다.</h1>
+<p class="mute">MRO 전문기업에서 SK 계열사 구매를 맡았고, 지금은 제약/바이오 기업에서 원료·설비·기자재·소모품을 구매합니다. 물량을 모아 필터 연간 단가계약으로 연 1억 5천만 원을 절감했고, 사내 최초 MRO 폐쇄몰을 도입하며 단가 3%를 네고했습니다. 지정학적 위기에는 대체 공급사를 미리 찾아 원료 공급이 끊기지 않게 대비했습니다.</p>
+</div>
+<div class="pic" aria-hidden="true">
+<svg viewBox="0 0 520 380" role="img">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="0" flood-color="#04140d" flood-opacity=".9"/></filter></defs>
+<g font-family="Noto Sans KR, sans-serif" font-size="15" font-weight="700" fill="#04140d">
+<g filter="url(#sh)">
+<rect x="18" y="30" width="128" height="52" rx="6" fill="#fff"/><rect x="18" y="164" width="128" height="52" rx="6" fill="#fff"/><rect x="18" y="298" width="128" height="52" rx="6" fill="#fff"/>
+<rect x="196" y="120" width="132" height="140" rx="8" fill="#ffd6e0"/>
+<rect x="374" y="52" width="130" height="58" rx="6" fill="#fff"/><rect x="374" y="270" width="130" height="58" rx="6" fill="#fff"/><rect x="374" y="161" width="130" height="58" rx="6" fill="#04140d"/>
+</g>
+<text x="82" y="62" text-anchor="middle">생산·공장</text><text x="82" y="196" text-anchor="middle">R&amp;D·QC</text><text x="82" y="330" text-anchor="middle">영업·지원</text>
+<text x="262" y="168" text-anchor="middle" font-size="17">구매부서</text><text x="262" y="192" text-anchor="middle" font-size="17">단일 창구</text>
+<text x="262" y="226" text-anchor="middle" font-size="13" font-weight="500">요청 검토 · 단가 검증</text>
+<text x="439" y="78" text-anchor="middle">소모품</text><text x="439" y="98" text-anchor="middle" font-size="13" font-weight="500">MRO몰</text>
+<text x="439" y="296" text-anchor="middle">일반·자산</text><text x="439" y="316" text-anchor="middle" font-size="13" font-weight="500">구매기안 → 발주</text>
+<text x="439" y="187" text-anchor="middle" fill="#fff">SAP</text><text x="439" y="207" text-anchor="middle" fill="#fff" font-size="13" font-weight="500">PO · 입고 · 마감</text>
+<g stroke="#04140d" stroke-width="3" fill="none" stroke-linecap="round"><path d="M150 56 C175 56 172 150 194 160"/><path d="M150 190 H194"/><path d="M150 324 C175 324 172 230 194 220"/><path d="M332 150 C352 140 350 84 372 82"/><path d="M332 230 C352 240 350 298 372 298"/><path d="M439 114 V158"/><path d="M439 266 V222"/></g>
+</g></svg>
+</div>
+</header>
+
+<div class="stats">
+<div class="stat"><div class="big num">2,500→3,000</div><span>MRO 폐쇄몰 운영 품목 수</span></div>
+<div class="stat"><div class="big num">1억 5천만 원</div><span>2027년 필터 단가계약 연간 절감(5%)</span></div>
+<div class="stat"><div class="big num">3% 네고</div><span>MRO 폐쇄몰 도입 계약 시 업체와 품목별 단가 협상</span></div>
+<div class="stat"><div class="big num">1,400만 원</div><span>쇼핑백 일괄 발주 전환 연간 절감(8%)</span></div>
+<div class="stat"><div class="big num">4h → 1h</div><span>AI 활용 구매실적 보고 작성 시간</span></div>
+<div class="stat"><div class="big num">100종</div><span>화학물질 MSDS 최신화</span></div>
+</div>
+
+<section class="band" id="way"><div class="wrap">
+<h2>원가와 공급 안정성을 지키는 방식</h2>
+<p class="mute">한 건의 발주보다, 같은 문제가 다시 생기지 않는 구조를 만드는 데 집중합니다.</p>
+<div class="way">
+<div><i>1</i><h3>물량을 모아 협상력을 만든다</h3><p>부서별·건별로 흩어진 수요를 연간 물량으로 묶어 단가계약과 일괄 발주로 단가를 낮춥니다.</p></div>
+<div><i>2</i><h3>기준을 세워 리스크를 막는다</h3><p>구매 경로, 표준계약서, MSDS 같은 공급사 서류를 기준으로 정리하고, 대체 공급사와 안전재고로 공급 중단에 대비합니다.</p></div>
+<div><i>3</i><h3>숫자로 원가를 증명한다</h3><p>시장가·실적가로 단가를 검증하고, 구매실적을 리포트로 만들어 절감 효과를 숫자로 보여줍니다.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="projects" style="background:var(--soft);border-block:2px solid var(--line)"><div class="wrap">
+<h2>핵심 프로젝트</h2>
+<p class="mute">(주)파마리서치에서 진행한 8개 프로젝트입니다. 각 프로젝트는 문제, 실행, 결과 순서로 정리했습니다.</p>
+<div class="ov" id="ov"></div>
+<div id="plist"></div>
+</div></section>
+
+<section class="band" id="career"><div class="wrap">
+<h2>경력</h2>
+<div class="tl">
+<div class="job">
+<div class="when num">2025.10 ~ 현재</div>
+<h3>(주)파마리서치 · 구매 정규직 사원</h3>
+<p class="mute">1993년 창립한 재생의학 기반 제약/바이오 기업, 제조공장 및 연구소 구매</p>
+<ul>
+<li>설비·기자재·실험소모품 구매 요청 접수, Spec 검토 및 발주</li>
+<li>복수 견적 비교, 시장가·실적가 검토 후 가격 협의 및 업체 선정</li>
+<li>신규 원료 수급처 발굴, 원물 전처리 가공(임가공) 업체 탐색</li>
+<li>SAP: BOM 기반 원료 소요량 계산, PO 생성, 입고·마감, 자재마스터·구매레코드 등록</li>
+<li>월별 구매실적 집계 및 MRO 세부내역 분석·보고</li>
+</ul>
+</div>
+<div class="job">
+<div class="when num">2023.07 ~ 2025.09</div>
+<h3>행복나래(주) · 구매/영업 정규직 매니저</h3>
+<p class="mute">SK하이닉스 자회사 MRO 기업, SK 계열사 구매 대행</p>
+<ul>
+<li>RFQ·입찰 진행, 시장가·실적가 비교 후 현업 예가 확인하여 낙찰</li>
+<li>선금이행보증증권·납품대금연동제 관리, PO별 납기 관리 및 지연 사유 분석</li>
+<li>장비·소모품 Spec DB 구축, 신규 협력사 등록 및 장기 미거래 업체 정리</li>
+<li>SAP 주문장 생성·송부, 판매·구매계약(RFP, 특화구매계약) 관리</li>
+</ul>
+<details><summary>행복나래 프로젝트 3개 보기</summary>
+<table class="stack"><thead><tr><th>프로젝트</th><th>한 일</th><th>결과</th></tr></thead><tbody>
+<tr><td>SK온 전용몰 구축<br><span class="num mute">'25.01~'25.09</span></td><td>카탈로그 인기상품 2,000개와 2회 이상 발주 품목 200개 선정, 단가 검증, 통합구매·특화계약, 유관부서 협업 및 Test Run</td><td>대덕기술원 도입('25.08), 고객사 상품코드 관리 및 PR 생성 간소화</td></tr>
+<tr><td>RPA 업무 자동화 도입<br><span class="num mute">'24.05~'24.06</span></td><td>구매 프로세스 요구사항정의서 작성, 통합테스트(QA/QC) 및 배포 지원</td><td>처리 시간 2분 → 1분(50% 단축), 사업부 포상</td></tr>
+<tr><td>R&amp;D 품목 단가계약<br><span class="num mute">'24.05</span></td><td>공급사 7곳 조사·비딩, 3개 고객사 신규 공급계약 체결 지원</td><td>기존 이익률 대비 2% 증가</td></tr>
+</tbody></table>
+</details>
+</div>
+</div>
+<h3 style="margin-top:8px">도구와 자격</h3>
+<div class="chips"><span>SAP (구매·자재)</span><span>AI 업무 자동화</span><span>ADsP</span><span>사회조사분석사 2급</span><span>컴퓨터활용능력 1급</span><span>한국사능력검정 1급</span><span>TOEIC Speaking IH</span><span>영어 · 국제경영 전공</span></div>
+</div></section>
+
+<section class="band why" id="why"><div class="wrap">
+<h2>SK케미칼 Pharma사업 구매에서 발휘할 강점</h2>
+<div class="cards">
+<div><h3>원가를 숫자로 만드는 구매</h3><p>물량을 모아 단가계약과 일괄 발주로 협상력을 만들고, 절감 효과를 숫자로 증명했습니다.</p><span class="ev">Evidence · 필터 단가계약 연 1억 5천만 원(5%), 쇼핑백 8%, 폐쇄몰 3%</span></div>
+<div><h3>공급이 끊기지 않게 하는 구매</h3><p>지정학적 위기에는 대체 공급사를 미리 찾고, 제조사 안전재고를 확보하고, 납기 지연에는 대체품을 찾아 연구·생산 일정을 지켰습니다.</p><span class="ev">Evidence · 원료 대체 공급사 발굴, 안전재고 협의, 납기 대응</span></div>
+<div><h3>계약과 규정으로 리스크를 막는 구매</h3><p>계약 유형별 표준계약서를 만들고, 구매 화학물질 MSDS를 최신화해 분쟁과 법규 리스크를 미리 막았습니다.</p><span class="ev">Evidence · 표준계약서 3종, MSDS 100종</span></div>
+</div>
+<p class="close">싸게, 그리고 끊김 없이. SK케미칼 Pharma사업의 원가와 공급 안정성을 함께 지키는 구매 담당자가 되겠습니다.</p>
+</div></section>
+</main>
+<footer>[SK케미칼] Pharma사업 구매 담당자 경력 모집 · 지원자 박현지 · 연락처는 제출한 이력서를 참고해 주세요.</footer>
+
+<script>
+{
+const P=[
+{id:"p7",t:"2027년 필터 연간 단가계약 체결",per:"'26.11 계약 체결",s:"연 1억 5천만 원 절감",
+prob:["반복 구매하는 필터를 건별로 발주해 연간 물량에 맞는 단가 협상력을 살리지 못했습니다."],
+act:["2027년 연간 필터 구매 물량을 기준으로 단가계약 추진","공급사와 연간 계약 조건 및 품목별 단가 협상","2027년 필터 연간 단가계약 체결"],
+res:["품목별 단가 5% 네고, 연간 약 1억 5천만 원 절감","2027년 필터 구매 전량에 계약 단가 적용"]},
+{id:"p1",t:"MRO 폐쇄몰 도입 및 소모성 자재 통합구매 체계 마련",per:"'26.05 ~ '26.09",s:"사내 최초 MRO 폐쇄몰",
+prob:["사업장별로 소모성 자재 구매 방식과 거래 채널이 흩어져 있었습니다.","반복 행정 업무가 많고, 부서·품목별 구매 이력을 추적하기 어려웠습니다."],
+act:["사업장·품목군별 구매 이력과 거래 채널 현황 분석","실험소모품·사무용품 등 반복 구매 품목 선정 및 카테고리 구성","시장가·기존 실적가로 단가 검증","MRO 업체와 도입 계약 체결 시 품목별 단가 협상","IT 및 개발 업체와 요구사항 협의","사용자 매뉴얼 제작 및 전사 배포"],
+res:["'26.09.07 사내 최초 MRO 폐쇄몰 정식 오픈, 운영 품목 2,500개 → 3,000개 확대","오픈 2주 만에 33건(70개 품목, 1,160만 원) 오류 없이 처리","도입 계약 단계에서 MRO 업체와 품목별 단가 3% 네고","부서별·품목별 구매 이력 추적과 품목코드별 단가 검증 체계 확보","사내 사업부 포상(우수)"],
+extra:'<ol class="steps"><li>구매 현황 분석</li><li>운영 품목 선정</li><li>단가 검증·협상</li><li>요구사항 협의</li><li>매뉴얼 배포</li><li>오픈·안정화</li></ol>'},
+{id:"p3",t:"쇼핑백 대량 일괄 발주 전환",per:"파마리서치",s:"원가 절감",
+prob:["부서별 소량·수시 발주로 단가 협상력이 낮았습니다.","품질·납기 지연에 상시 노출되어 있었습니다."],
+act:["부서별 수요를 취합하고 구매부서가 공급사 소통 창구를 일원화","10,000매 기준 대량 일괄 발주 체계로 전환","대량 발주를 조건으로 단가 인하 협의","제조사가 상시 안전재고를 보유하도록 협의"],
+res:["전년 발주 기준 매입 비용 약 8% 절감(연간 약 1,400만 원)","품질·납기 지연 리스크 해소 및 리드타임 개선"]},
+{id:"p8",t:"원료 공급 리스크 대응: 대체 공급사 발굴",per:"파마리서치",s:"공급 안정성",
+prob:["지정학적 위기로 해외 의존도가 높은 원료의 수급 불안이 우려되었습니다."],
+act:["제조기획팀과 필요 수량을 사전에 파악","대체 공급사를 발굴하고 납기·조달 가능성 검토"],
+res:["원료 수급 차질에 대비한 대체 공급 경로 사전 검토","생산 일정에 맞춘 선제적 수급 대응 체계 마련"]},
+{id:"p4",t:"구매 표준계약서 3종 제정",per:"'26.09",s:"계약 표준화",
+prob:["거래마다 계약서 양식이 달라 분쟁 리스크와 행정 비효율이 컸습니다."],
+act:["자산 계약 약 35건, 5천만 원 이상 법무검토 계약 5건 분석","거래 유형을 3종으로 분류하고 핵심 조항 설계","준법경영팀과 조항별 법적 리스크 검토·협의","전사 구매 표준계약서로 적용"],
+res:["계약 유형별 표준화로 계약 검토 기간 단축","납기·검수·하자보증·지체상금·품질 조항 명확화로 분쟁 리스크 사전 차단"],
+extra:'<table class="stack"><thead><tr><th>계약서</th><th>쓰는 거래</th></tr></thead><tbody><tr><td>물품구매</td><td>원료·소모품 등 물품 공급</td></tr><tr><td>장비도입</td><td>설비·장비 도입과 설치, 하자보수</td></tr><tr><td>제작물도급</td><td>금형 등 주문 제작</td></tr></tbody></table>'},
+{id:"p5",t:"구매 화학물질 MSDS 최신화",per:"'26.03 ~ '26.04",s:"화학물질 정보 관리",
+prob:["구매 화학물질의 MSDS가 최신본인지 확인되지 않아 안전·법규 대응에 공백이 있었습니다."],
+act:["구매 화학물질 100종의 MSDS 보유 현황 점검","공급사별 최신 개정본 요청 및 수집","QC/QA 등 관련 부서 공유 시스템 업데이트 후 검토 요청"],
+res:["100종 MSDS 최신화 완료","유관부서가 최신 서류를 직접 조회하는 안전관리 체계 마련"]},
+{id:"p2",t:"전사 통합구매 프로세스 수립",per:"'26.01 ~ '26.10",s:"구매 창구 일원화",
+prob:["부서마다 공급사에 직접 구매를 요청하고 각자 구매하는 관행이 있었습니다.","구매 통제와 투명성이 약했습니다."],
+act:["부서별 비공식 구매 관행 파악","구매 유형별 경로 설계: 소모품은 MRO몰, 그 외는 구매기안·구매요청서 후 구매부서 발주","자산 등 고액 구매도 같은 체계로 일원화","통합구매절차 안내자료 제작·전사 배포('26년 초), MRO몰 오픈에 맞춰 개정"],
+res:["부서별 개별 구매 차단, 구매부서 단일 창구 발주 체계 확립","소모품·일반·자산 유형별 표준 구매 경로 수립"],
+extra:'<div class="ba"><div><b>Before</b><p>각 부서가 공급사에 직접 요청하고 개별 구매</p></div><span class="arr">→</span><div class="after"><b>After</b><p>소모품: MRO몰<br>일반·자산: 구매기안 → 구매요청 → 구매부서 발주</p></div></div>'},
+{id:"p6",t:"구매실적 보고 리포트 고도화",per:"'26.10 ~ '26.11",s:"AI 활용 보고 자동화",
+prob:["월별 구매실적 보고를 수작업으로 취합해 시간이 오래 걸렸습니다."],
+act:["리포트 구조 재설계: 구매실적 종합, 실적 비교, 품목군 세부내역, MRO 세부내역","AI로 데이터 취합·정리를 자동화하고 수치 검토 중심으로 전환","납기관리·단가변동 분석 탭 추가 예정"],
+res:["구매실적 보고 작성 시간 4시간 → 1시간(75% 단축)"],
+extra:'<div class="bar old"><span>기존 수작업 <b class="num" style="width:100%"></b></span></div><p class="mute num" style="margin:0">월 4시간</p><div class="bar"><span>AI 활용 후 <b style="width:25%"></b></span></div><p class="mute num" style="margin:0">월 1시간</p>'}
+];
+const li=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+document.getElementById('ov').innerHTML=P.map((p,i)=>`<a href="#${p.id}"><small>Project ${i+1} · ${p.s}</small><b>${p.t}</b></a>`).join('');
+document.getElementById('plist').innerHTML=P.map((p,i)=>`<article class="proj" id="${p.id}"><div class="ph"><h3>${i+1}. ${p.t}</h3><span class="per num">${p.per}</span></div><div class="pb"><section><h4>문제</h4>${li(p.prob)}</section><section><h4>실행</h4>${li(p.act)}</section><section class="res"><h4>결과</h4>${li(p.res)}</section></div>${p.extra?'<div class="extra">'+p.extra+'</div>':''}</article>`).join('');
+for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+}
+</script>
+<style>@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;font-weight:700}}</style>
+</body>
+</html>
